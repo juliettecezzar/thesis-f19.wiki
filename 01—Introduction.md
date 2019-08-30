@@ -13,6 +13,8 @@ Collate your images into a folder labeled with your team name, and upload that f
 
 03) Create a small saddle-stitched history book/pamphlet from the images we collated from the whole class. You may add any content that you think would best frame, explain, or critique the content of the book. It should be no larger than 6x9in. Print and bind it and bring it to class.
 
+04) Find or create 5-10 images of work from previous classes that you think represent your best work. Put them in a folder named Firstname_Lastname and [put that folder here](https://drive.google.com/open?id=1wwbD8IAobV1yopm9yH1Xx9UEuOWE9jPz).
+
 
 Class notes:
 On mastery
