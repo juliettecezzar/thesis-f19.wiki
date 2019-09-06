@@ -28,6 +28,7 @@ It's important to keep talking about what design is and why it matters. Design u
 * Be mindful about how you limit yourself. There are moments when you should be going all in on something you love, and there are moments when you should be expanding outwards and taking in something that you don't particularly want to do. You've been told your whole life what you should and shouldn't like, and that you should be performing some perfect and pure version of yourself, which (oddly enough) tends to match others' expectations. You're a lot of things, and you can do a lot of things. This is a good time to unearth that complexity, and ask yourself what really matters to you.  
 * Learning AfterEffects: This is a super easy and brief basics tutorial set: http://www.videocopilot.net/basic/
 * Rebecca Solnit, [Hope in the Dark](https://www.brainpickings.org/2015/12/30/rebecca-solnit-hope-in-the-dark/)
+* Consider looking at your slides and listing out three strengths and three weaknesses. As the year moves on, I would encourage you to go deeper into one of your strengths and work on bringing up one of your weaknesses. If you're not sure where to start, ask a peer or a faculty to review your work.
 
 ### Exercise 1
 
