@@ -18,11 +18,14 @@
 
 [Camila Ullauri](https://camilaullauri.tumblr.com/)
 
+[Isabella Wang](https://isabellasthesisblog.wordpress.com)
 
-Shivani Toshniwal
 
-Isabella Wang
+
+[Shivani Toshniwal](https://toshs692-shivani.tumblr.com/)
+
+[Tommy Park](https://parkt669.tumblr.com/post/187532363209/design-is-the-most-human-thing-about-us-design-is)
+
+[Jyudeh Jarrett](https://maokai.tumblr.com/)
 
 Ellie Wolfond
-
-Jyudeh Jarrett
