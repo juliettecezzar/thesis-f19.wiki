@@ -33,7 +33,7 @@ It's important to keep talking about what design is and why it matters. Design u
 ### Exercise 1
 
 I gave you this exercise so that you can:
-* you can think through the question of "why does what I make look like it does?" 
+* think through the question of "why does what I make look like it does?" 
 * recognize that different people have different sources and references
 * understand that people with similar references make similar work
 * continue to build an archive of precedents that are meaningful to you
