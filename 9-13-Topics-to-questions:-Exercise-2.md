@@ -1,20 +1,20 @@
 9-9:30 
-* intro
+## intro
 
 9:30-10:30 
-* image presentations (exercise 2) x 7
+## image presentations (exercise 2) x 7
 
 10:30-10:45 
-* break
+## break
 
 10:45- 11:45
-* image presentations (exercise 2) x 8
+## image presentations (exercise 2) x 8
 
 11:45-12:15 
-* break
+## break
 
 12:15–2:40
-* in-class ideation exercise
+## in-class ideation exercise
 
 ### The Work of Thesis
 Thesis is as much about the design process as design projects. By moving through the design process — research, ideation, prototyping, iteration, and presentation — students will begin to develop projects by way of exploration across multiple media. Students will be asked to reflect on how their ideas—as expressed through design—sits alongside historical precedent and shapes culture in the present. It provides an opportunity for visual innovation through the development of a rigorous design process. This includes articulation of research, which contextualizes how one’s work pos- its itself within larger historical, cultural, social, and technological frameworks.
@@ -33,9 +33,10 @@ How are you speaking to your audience?
 
 Form is how we deliver content, but first we have to know who we’re talking to and why it matters. A successful or “good” project has all 4 of the above elements, and they all come together thoughtfully.
 
+
 Or in other words:
-Thesis Instance
-**Subject Matter × Question × Audience × Medium**
+
+Thesis Instance = **Subject Matter × Question × Audience × Medium**
 
 
 
