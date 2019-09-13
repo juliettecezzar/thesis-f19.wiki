@@ -1,23 +1,18 @@
-9-9:30 
-## intro
+For next week:
 
-9:30-10:30 
-## image presentations (exercise 2) x 7
+1) [1 hr] Write a description of three potential projects **for the person that you were paired with**, and post them to your blog. Start your description with the words "what if." Make sure your description includes answers to these four questions: 
+* What is the content?
+* What is the question?
+* What is the medium?
+* What is the audience?
 
-10:30-10:45 
-## break
+Remember that this isn't about giving the person advice, and it doesn't matter what that person intends to do or wants to do. It's just an ideation exercise, and you're using someone else's interests as a starting point because it's easier to understand the concept than if you do it for your own project. That will come next.
 
-10:45- 11:45
-## image presentations (exercise 2) x 8
+2) [2 hours finding texts and copying them into a document, 2 hours typesetting, 1 hour cover layout, 1 hour print and bind] Create a reader for your subject area. Find 6 critical essays that range between 2000 and 8000 words and lay them out in a 7x9 saddle-stitched book. This should be **text only**. As with the images, think about the selection and the sequence. **For the cover,** arrange half of your images on the cover (128 total), 64 on the front and 64 on the back, with **no text**. Look at other books of similar size before making decisions about your type size and spacing. Print the book and saddle stitch it.
 
-11:45-12:15 
-## break
-
-12:15–2:40
-## in-class ideation exercise
 
 ### The Work of Thesis
-Thesis is as much about the design process as design projects. By moving through the design process — research, ideation, prototyping, iteration, and presentation — students will begin to develop projects by way of exploration across multiple media. Students will be asked to reflect on how their ideas—as expressed through design—sits alongside historical precedent and shapes culture in the present. It provides an opportunity for visual innovation through the development of a rigorous design process. This includes articulation of research, which contextualizes how one’s work pos- its itself within larger historical, cultural, social, and technological frameworks.
+Thesis is as much about the design process as design projects. By moving through the design process — research, ideation, prototyping, iteration, and presentation — students will begin to develop projects by way of exploration across multiple media. Students will be asked to reflect on how their ideas — as expressed through design — sit alongside historical precedent and shapes culture in the present. It provides an opportunity for visual innovation through the development of a rigorous design process. This includes articulation of research, which contextualizes how one’s work posits itself within larger historical, cultural, social, and technological frameworks.
 
 ### What makes a project ”good?”
 Oftentimes, people think what makes a project “good” is style. It’s common to hear “I like the way it looks” or “It’s striking.” While we all have visceral reactions to form—whether positive or negative—that’s actually not what makes a project successful.
@@ -97,5 +92,13 @@ Thesis Instance = **Subject Matter × Question × Audience × Medium**
 6)
 * Elizabeth
 * Isabella
+
+7) 
+* Max
+* Ellie
+
+8)
+* Militza
+* Elizabeth
 
 
