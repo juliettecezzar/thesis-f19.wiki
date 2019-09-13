@@ -28,7 +28,7 @@ What are you addressing? What’s the content? What’s the context?
 Why are you addressing it? What is your unique point of view/idea/concept?
 * How do we give form to different voices?
 * Can design change commerce? Can Design change our minds?
-*How will we communicate between languages, nations, and generations?
+* How will we communicate between languages, nations, and generations?
 * What's the relationship between what something looks like and what it is?
 * What will we become, now that life means living with computers?
 * How will we learn, know, and remember?
