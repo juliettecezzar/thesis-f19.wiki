@@ -4,7 +4,7 @@
 
 Working in small groups, identify 10 **works** of graphic or communication design that you think we as a group should be familiar with in order to talk about design today. They can be from any era. Be aware of how you are making your choices: think about what you consider to be your history, not just what Google thinks is the "top ten," or what you think someone else thinks you should count as important.    
 
-Collate your images into a folder labeled with your team name, and upload that folder into [this shared folder](https://drive.google.com/drive/folders/1M01t6cwWEGqUzKPN0dDpeDtf1dQTXyoB). Each image should begin with the year and designer (for example: 1983_April_Greiman_image04.jpg, 1977_anonymous_image03.jpg).You will have to be logged into your New School account to access the folder. Print out your ten works in the design lab, with the date of the work directly underneath. Bring these printouts back to the classroom by 1:40pm.
+Collate your images into a folder labeled with your team name, and upload that folder into [this shared folder](https://drive.google.com/open?id=1wwbD8IAobV1yopm9yH1Xx9UEuOWE9jPz). Each image should begin with the year and designer (for example: 1983_April_Greiman_image04.jpg, 1977_anonymous_image03.jpg).You will have to be logged into your New School account to access the folder. Print out your ten works in the design lab, with the date of the work directly underneath. Bring these printouts back to the classroom by 1:40pm.
 
 ## For next week: 
 01) Please read [the introduction to _Are We Human?_](https://drive.google.com/file/d/19T09y4uaxChSGDamMsuSCSncvG-6r1hX/view) by Beatriz Colomina and Mark Wigley.
