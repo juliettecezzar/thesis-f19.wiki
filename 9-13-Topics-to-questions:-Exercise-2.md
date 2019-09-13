@@ -38,5 +38,46 @@ Or in other words:
 
 Thesis Instance = **Subject Matter × Question × Audience × Medium**
 
+### Exercise: 
+* Talk to your partner to get a deeper understanding of their subject matter. Write it on the card. Then:
+1) 
+* Choose what you think would be a good question to address.
+* Choose a medium. 
+* Choose an audience. 
+* Think it through. Take some notes.
+* Write on the index card a description of the proposed project. Start with "What if."
+* Rewrite the description of the project on your blog.  
+
+2) 
+* Choose a different question to address.
+* Choose a medium. 
+* Choose an audience. 
+* Think it through. Take some notes.
+* Write on the index card a description of the proposed project. Start with "What if."
+* Rewrite the description of the project on your blog. 
+
+### Teams
+* Yoomi
+* Camila
+
+
+* Qiyao 
+* Olivia
+
+
+* Prithi
+* Suah
+
+
+* Shivani
+* Tommy
+
+
+* Sulamita
+* Mimi
+
+
+* Elizabeth
+* Isabella
 
 
