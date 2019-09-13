@@ -57,26 +57,27 @@ Thesis Instance = **Subject Matter × Question × Audience × Medium**
 * Rewrite the description of the project on your blog. 
 
 ### Teams
+1)
 * Yoomi
 * Camila
 
-
+2)
 * Qiyao 
 * Olivia
 
-
+3)
 * Prithi
 * Suah
 
-
+4)
 * Shivani
 * Tommy
 
-
+5)
 * Sulamita
 * Mimi
 
-
+6)
 * Elizabeth
 * Isabella
 
