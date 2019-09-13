@@ -26,10 +26,27 @@ Rather than asking if a project’s form looks good or bad, ask what meaning doe
 What are you addressing? What’s the content? What’s the context?
 2. **Question**
 Why are you addressing it? What is your unique point of view/idea/concept?
+* How do we give form to different voices?
+* Can design change commerce? Can Design change our minds?
+*How will we communicate between languages, nations, and generations?
+* What's the relationship between what something looks like and what it is?
+* What will we become, now that life means living with computers?
+* How will we learn, know, and remember?
+* How do we as designers create and shape places, communities, cities?
+
 3. **Audience**
 Who are you speaking to? 
 4. **Medium**
 How are you speaking to your audience?
+* Book (happens once)
+* Periodical (a series with common elements)
+* Website
+* Motion graphic
+* Typeface
+* Software
+* Digital product / app
+* Package
+* Spatial graphic / exhibition graphic
 
 Form is how we deliver content, but first we have to know who we’re talking to and why it matters. A successful or “good” project has all 4 of the above elements, and they all come together thoughtfully.
 
