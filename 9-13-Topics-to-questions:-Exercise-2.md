@@ -38,7 +38,7 @@ Or in other words:
 
 Thesis Instance = **Subject Matter × Question × Audience × Medium**
 
-### Exercise: 
+### Exercise (to present at 2:00): 
 * Talk to your partner to get a deeper understanding of their subject matter. Write it on the card. Then:
 1) 
 * Choose what you think would be a good question to address.
