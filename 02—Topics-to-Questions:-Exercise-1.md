@@ -5,6 +5,8 @@ Assemble a narrative set of 256 images that talk about something you're really i
 * No text on or around the image
 * Each image numbered with any metadata (artist or work name, date) in the filename
 
+Upload all images to: https://drive.google.com/drive/folders/1wwbD8IAobV1yopm9yH1Xx9UEuOWE9jPz
+
 The fastest thing to do is use scripting tools to sequence images into an indesign document and then export as jpgs. You can ask "how do I" questions in Google for pretty much anything that is repetitive and time-consuming.
 
 Try to source at least half of your images from archives and books. Here is a list of books in the Communication Design Library in the 10th floor Design Lab, and here are some online archives you have access to:
