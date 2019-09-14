@@ -11,6 +11,8 @@ Remember that this isn't about giving the person advice, and it doesn't matter w
 2) [2 hours finding texts and copying them into a document, 2 hours typesetting, 1 hour cover layout, 1 hour print and bind] Create a reader for your subject area. Find 6 critical essays that range between 2000 and 8000 words and lay them out in a 7x9 saddle-stitched book. This should be **text only**. As with the images, think about the selection and the sequence. **For the cover,** arrange half of your images on the cover (128 total), 64 on the front and 64 on the back, with **no text**. Look at other books of similar size before making decisions about your type size and spacing. Print the book and saddle stitch it.
 
 
+## In class
+
 ### The Work of Thesis
 Thesis is as much about the design process as design projects. By moving through the design process — research, ideation, prototyping, iteration, and presentation — students will begin to develop projects by way of exploration across multiple media. Students will be asked to reflect on how their ideas — as expressed through design — sit alongside historical precedent and shapes culture in the present. It provides an opportunity for visual innovation through the development of a rigorous design process. This includes articulation of research, which contextualizes how one’s work posits itself within larger historical, cultural, social, and technological frameworks.
 
@@ -100,5 +102,21 @@ Thesis Instance = **Subject Matter × Question × Audience × Medium**
 8)
 * Militza
 * Elizabeth
+
+
+### Some things I referenced (and some things that came to mind after)
+* On women's bodies and perfection: Jia Tolenito, [Athleisure, barre and kale: the tyranny of the ideal woman](https://www.theguardian.com/news/2019/aug/02/athleisure-barre-kale-tyranny-ideal-woman-labour?CMP=share_btn_tw) 
+
+* On order and collection: [Things Organized Neatly](https://thingsorganizedneatly.tumblr.com/)
+
+* On ideological modernism vs luxury modernism: Alexandra Lange, [Less But Better](https://archpaper.com/2011/07/less-but-better/)
+
+* On the idea that we control our own happiness: Daniel Gilbert, [Stumbling on Happiness](https://g.co/kgs/LdaFxL)
+
+* On the chasm between deaf culture and hearing culture: Andrew Solomon, [Far from the Tree](https://g.co/kgs/rHc7PA)
+
+* The future of interface is no interface: Tim Urban, [Neuralink and the Brain's Magical Future](https://waitbutwhy.com/2017/04/neuralink.html)
+
+
 
 
