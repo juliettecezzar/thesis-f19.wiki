@@ -42,9 +42,9 @@ Looking at typography. Some books I would recommend:
 
 * Prithi: [For in your tongue, I cannot fit – art installation by Shilpa Gupta](https://www.e-flux.com/announcements/206384/shilpa-guptafor-in-your-tongue-i-can-not-fit/)
 
-* Tommy: [An interesting thing related to wabi-sabi](https://mymodernmet.com/kintsugi-kintsukuroi/)
+* Tommy: [An interesting thing related to wabi-sabi](https://mymodernmet.com/kintsugi-kintsukuroi/), [irreverent history of Japan](https://www.youtube.com/watch?v=Mh5LY4Mz15o)
 
-* Sulamita: [On transitional objects, from the 1950s](https://llk.media.mit.edu/courses/readings/Winnicott_ch1.pdf)
+* Sulamita: [On transitional objects, from the 1950s](https://llk.media.mit.edu/courses/readings/Winnicott_ch1.pdf), [On knolling] (https://laughingsquid.com/knolling-organized-inventories-of-emergency-services/)
 
 * Isabella: [Cyborg Manifesto, Donna Haraway, 1985](https://monoskop.org/images/4/4c/Haraway_Donna_1985_A_Manifesto_for_Cyborgs_Science_Technology_and_Socialist_Feminism_in_the_1980s.pdf)
 
