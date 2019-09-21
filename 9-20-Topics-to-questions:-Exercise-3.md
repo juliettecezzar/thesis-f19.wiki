@@ -50,7 +50,7 @@ Looking at typography. Some books I would recommend:
 
 * Yoomi: [Masochism book by Gilles Deleuze](https://mitpress.mit.edu/books/masochism), [Learning to Love You More project by Miranda July](http://www.learningtoloveyoumore.com/), [Double Game by Sophie Calle](http://www.violetteeditions.com/books/double-game.html)
 
-
+* Olivia: [On making dance accessible to the blind](https://brooklynrail.org/2019/09/dance/This-Is-What-Accessibility-Sounds-Like)
 
 
 
