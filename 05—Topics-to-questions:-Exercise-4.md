@@ -10,7 +10,7 @@ When we meet, we’ll be talking about the arc of your investigations for the ye
 
 For this coming week, thesis will be about ideation and validation. What’s the best way to come up with ideas? How do we know when our ideas are good, if they’re worth pursuing? How do we know which ideas are good, and how do we measure that? How do we communicate our ideas enough (but not too much) to be able to discuss them?
 
-The next time around, we will spend less on the ideation and validation part, and more on the prototyping/form-making. So for this one, I would suggest choosing your most comfortable and familiar medium. 
+The next time around, we will spend less on the ideation and validation part, and more on the prototyping/form-making. So for this one, I would suggest choosing your most comfortable and familiar medium, and think through how to make something you didn't expect in that medium. 
 
 ---
 
