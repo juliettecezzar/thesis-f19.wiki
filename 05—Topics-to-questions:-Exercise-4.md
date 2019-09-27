@@ -5,6 +5,15 @@ Choose one of the ideas you laid out and think about the **content** and the **m
 
 Your prototypes should be quick and 1:1, meaning that they are the least amount of decision-making to express the core of what it is that you're doing. Making things that are 1:1 in scale but free of color and formal choices is usually the right way to go. So if it's a website, create wireframes. If it's a book, make a full-size black and white laser-printed mockup. If it's something spatial, tile sheets of black and white paper at full size. Make something at full size that represents the thing you're going to make, but doesn't have any of the details.
 
+---
+When we meet, we’ll be talking about the arc of your investigations for the year, specifically thinking through the ways that your interests and your questions can materialize into form. We are working on multiple projects this semester so that we can practice the design process itself. Please approach these projects in the spirit of learning, rather than just demonstrating what you know: it’s not a quiz, but an opportunity to discover your process and learn what you don’t know.
+
+For this coming week, thesis will be about ideation and validation. What’s the best way to come up with ideas? How do we know when our ideas are good, if they’re worth pursuing? How do we know which ideas are good, and how do we measure that? How do we communicate our ideas enough (but not too much) to be able to discuss them?
+
+The next time around, we will spend less on the ideation and validation part, and more on the prototyping/form-making. So for this one, I would suggest choosing your most comfortable and familiar medium. 
+
+---
+
 > "That's another thing we've learned from your Nation," said Mein Herr, "map-making. But we've carried it much further than you. What do you consider the largest map that would be really useful?"
 
 > "About six inches to the mile."
