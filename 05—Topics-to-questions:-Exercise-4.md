@@ -15,4 +15,4 @@ Your prototypes should be quick and 1:1, meaning that they are the least amount 
 
 > "It has never been spread out, yet," said Mein Herr: "the farmers objected: they said it would cover the whole country, and shut out the sunlight! So we now use the country itself, as its own map, and I assure you it does nearly as well. 
 
-> From Sylvie and Bruno Concluded by Lewis Carroll, first published in 1893.
+> — From _Sylvie and Bruno Concluded_ by Lewis Carroll, first published in 1893.
