@@ -1,4 +1,4 @@
-We will be having individual meetings today. IF you haven't already, [please sign up for a slot here](https://docs.google.com/spreadsheets/d/1FvWgNES8kGwl4SvVBB3zfHSyZLWnIOWYejR2Xwoap28/edit#gid=0).
+We will be having individual meetings today. If you haven't already, [please sign up for a slot here](https://docs.google.com/spreadsheets/d/1FvWgNES8kGwl4SvVBB3zfHSyZLWnIOWYejR2Xwoap28/edit#gid=0).
 
 In the time outside of your individual meeting, please work in the lab or in the classroom on your first experiment. which will be due in three weeks. 
 Choose one of the ideas you laid out and think about the **content** and the **medium** from that idea. Find 5 examples of work that share the same content and medium and post them to your blog. Then come up with three variations on that idea, and make three prototypes to explain your three variations. 
