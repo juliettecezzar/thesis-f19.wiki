@@ -1,5 +1,5 @@
 9-9:15
-* Introduction: what is validation?
+* Introduction: what is [validation](https://docs.google.com/document/d/14lKMVi_8-7SPO746AoDJ229XxI_MUFXqNS3nTGv6QD4/edit)?
 
 9:15–12:15
 * Meet in groups
