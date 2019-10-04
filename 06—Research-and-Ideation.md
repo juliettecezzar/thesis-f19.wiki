@@ -40,3 +40,74 @@ In this version, try to test your assumptions, especially if there are any you'r
 
 1:00–2:40
 * Share back (large group)
+
+### Tommy
+* Wabi Sabi/Asymmetry, content is seven principles
+* half letter landscape book, unusual material/bind. Can you put rice paper through the riso? 
+
+### Ellie
+* Formlessness/fluidity, content is rocks (from a web archive)
+* Periodical, one letter of the alphabet - experiment with materials - different papers in the same volume, different kinds of ink (maybe?)
+* scale - 5x8 or smaller
+
+### Yoomi
+* extreme contrast, cruelty, content is photographs, photographs of performance art, poetry/art of cruelty 
+* two small books bound vertically within a large cover
+* two small books material thin paper / delicate; cover material is contrasting
+* binding is strings or rough twine 
+* pick one: inside/outside or two books that are soft/hard
+
+### Camile
+* what things look like / what they are. Everyday mundane items (3) maybe food, on them have some sort of label or sticker that obscures the value; well-known brands on stickers
+* plastic/ sticker paper, maybe tattoo transfers or engraving - depends on object or item
+
+### Mimi
+* How do we perceive motion, content: vector images of bodies in motion
+* book, half letter or smaller, cover stock
+* accordion - try dry adhesive "tape" (puts down a line of adhesive)
+
+### Qiyao
+* Waste Management, content is 10 icons labeled
+* cards, recycled paper for real
+* poker card size
+
+### Sulamita
+* Objects and identity, content is self-created still life photos, written instructions, answer key
+* poster AND ONLY THREE - 20 x 30 or larger
+
+### Militza
+* Mental illness, advice on how to cope with things
+* 5 cards, material plexiglass or other hard material, ID card scale or keyring card scale
+
+### Suah
+* Korean word numchi; content is 5 written scenarios and prompts for choosing actions
+* interactive mobile website - sketch to design and prototype
+
+### Olivia
+* Deaf/HOH experience; content is visualizations of written perspectives on deaf/HOH sound interpretation, 3
+* Book, 6x7 - think about making it bigger if it's not that many pages
+* material in response to scale
+
+### Prithi
+* Utopias; content is slogans / created images in 3D / QR codes 
+* 3 posters 30 x 40 big, thick plotter paper >>> motion graphic posters / AR 
+
+### Isabella
+* Machine and designer. Content is prompts for the data points for the machine learning, sample data itself
+* Web application, sketch and prototype.io
+
+### Elizabeth
+* Metabolism architecture principles > GD/CD, content is interview between RK and AI, relevant Q&A
+* Book, hardcover like a religious text, 3.5 x 7, biblical thin: 100% Rag paper for ink drawing
+
+### where to find paper
+
+* paper in the lab
+* paper city 
+* blick/art stores - look through the pads
+* inkjet - double sided Mitsubishi paper 
+* online: glodan.com, paper-papers.com 
+* Neenah.com or French Papers: order samples up to 20 13x19 pages, paper is free, you pay for shipping 
+* Newspaper Club newspaper.co.uk?? 
+
+
