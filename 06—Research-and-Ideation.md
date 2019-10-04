@@ -14,7 +14,7 @@ In this version, try to test your assumptions, especially if there are any you'r
 
 ***
   
-##Your need for external validation stands in the way of your success. Practice self-validating your projects so that you can build confidence in your work _because reasons_, not because someone else was nice to you.
+## Your need for external validation stands in the way of your success. Practice self-validating your projects so that you can build confidence in your work _because reasons_, not because someone else was nice to you.
 
 
 ***
