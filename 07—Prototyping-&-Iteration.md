@@ -5,15 +5,16 @@
 * discussion: what are prototypes for?
 * what do you talk about when you look at a prototype?
 
-10:00–12:00
+10:00–11:30
 * Small groups: discussing prototypes, giving feedback
 
-12:00–12:30
+11:30–12:00
 * break
 
-12:30–1:15
+12:00–1:00
 * InDesign redux
+* On printing and production
 
-1:15–2:40
+1:00–2:40
 * share back, next steps
 
