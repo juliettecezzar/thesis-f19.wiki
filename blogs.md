@@ -28,4 +28,4 @@
 
 [Jyudeh Jarrett](https://maokai.tumblr.com/)
 
-Ellie Wolfond
+[Ellie Wolfond](https://wolfeway.tumblr.com/)
