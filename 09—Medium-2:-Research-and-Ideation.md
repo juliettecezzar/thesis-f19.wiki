@@ -12,14 +12,14 @@
 * Meet in groups of three to give feedback on each others' ideas. Fill out the form, take a picture of it, and post it to your blog.
 
 * 9:15 Tommy
-* 9:30 Sulamita
+* 9:30 Militza
 * 9:45 Prithi
 * 10:00 Qiyao
 * 10:15 Olivia
 * 10:30 Shivani
 * 10:45 Ellie
 * 11:00 Suah
-* 11:15 Militzia
+* 11:15 Sulamita
 * 11:30 Max
 * 11:45 Yoomi
 * 12:00 Elizabeth
