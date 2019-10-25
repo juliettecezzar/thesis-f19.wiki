@@ -1,5 +1,5 @@
 ## For next Friday
-* Using the feedback from class today, commit to a direction and make a draft of your second project. It should be a complete attempt towards the thing that you are making, in the medium you are working in, but missing some of the details. 
+Using the feedback from class today, commit to a direction and make a draft of your second project. It should be a complete attempt towards the thing that you are making, in the medium you are working in, but missing some of the details. 
 
 ## In class
 9–9:15 
