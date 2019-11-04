@@ -40,9 +40,11 @@
 
 * We didn't cover it in class, but you can also create patterns in Illustrator in a very similar way. here's the 7-minute tutorial on it: https://www.linkedin.com/learning/illustrator-cc-2015-one-on-one-mastery/introducing-the-automated-pattern-editor?u=75880858.
 
+### In General:
+
 * There are a zillion more tutorials here that you are already paying for since we have a school-wide Lynda (now "Linked-In Learning") license. I would particularly recommend [David Blatner for InDesign](https://www.linkedin.com/learning/indesign-cc-2019-essential-training/indesign-learn-the-fundamentals?u=75880858). This is [Illustrator 2019 with Deke McClelland](https://www.linkedin.com/learning/illustrator-cc-2019-one-on-one-advanced/the-world-s-most-advanced-illustrator-training?u=75880858). For [AfterEffects, this 4-hour beginner course](https://www.linkedin.com/learning/after-effects-cc-2019-essential-training-motion-graphics/creating-motion-graphics-in-after-effects?u=75880858) is pretty good, though I learned it back in the stone age with [this much shorter set of videos](http://www.videocopilot.net/basic/).
 
-* Don't underestimate and don't skip these tutorials or any other kind of learning that is free and available to you. Video means you can go at your own pace, starting and stopping and re-watching as many times as you have to. Being good at stuff feels really, really good. Knowing how to do things feels really good. Not being limited by your technical skills feels really good. You deserve to feel good.
+* Don't underestimate and don't skip these tutorials or any other kind of learning that is free and available to you. Video means you can go at your own pace, starting and stopping and re-watching as many times as you have to. Videos don't judge you. Being good at stuff feels really, really good. Knowing how to do things feels really good. Not being limited by your technical skills feels really good. You deserve to feel good.
 
-
+* Nothing is a waste of time. I learned the fundamentals of coding using a now-defunct "CD authoring" application called Director. Hours and hours spent trying to get shadows right in renderings taught me the basics of Photoshop. Dozens of horrible mistakes taught me print production. I don't transcribe anymore but learning how to type meant that I could write 100+ emails a day when I was director without breaking a sweat. Learn it all.
 
