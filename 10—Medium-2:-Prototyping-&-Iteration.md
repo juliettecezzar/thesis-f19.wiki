@@ -9,16 +9,16 @@
 
 * It's still the best software for multiple-page documents and for setting type. When using images, make sure that you are tracking what's happening in the Links panel. Effective PPI should be at or near 300. You can also right-click any image and select "open in..." in order to edit.
 
-* If you bring in black and white (grayscale) images, you can select both the foreground and the background color. Option-clicking an element and then dragging it will duplicate it. Holding down shift will restrain to either up-down or right-left. Option-Command-4 will duplicate the previous action.
+* If you bring in black and white (grayscale) images, you can select both the foreground and the background color. Option-clicking an element and then dragging it will duplicate it. Holding down **shift** will restrain to either up-down or right-left. **Option-Command-4** will duplicate the previous action.
 
 ### On Photoshop: 
 * Photoshop reads images as hundreds of tiny little boxes. It does a bunch of math on the color values for each of those boxes whenever you make a change to the image, like changing the saturation or contrast. 99% of the time, as a designer I use it to change the color mode (RGB, CMYK, Grayscale), change the size, knock out a background, or optimize the color and contrast. As designers, we generally don't use it for illustration or image alteration (like making models look like they have bigger eyes, etc. – that's someone else's job). Again, pay attention to pixel dimensions: a 300px x 300px image will print full resolution at 1in x 1in. 1200px x 1500px will be full resolution at 4in x 5in. 
 
 * You can't just make these images bigger, because Photoshop only takes away information, never adds any. If you have a really garbage image, you can use a couple of tricks, like applying Gaussian Blur or the "Color Halftone" filter after jacking up the pixel dimensions.
 
-* If you have a bunch of images for which you are doing the same operation, consider creating an action (Window > Actions) and then going to File > Automate > Batch to run that action on all of the files.
+* If you have a bunch of images for which you are doing the same operation, consider creating an action (**Window > Actions**) and then going to **File > Automate > Batch** to run that action on all of the files.
 
-* If you're knocking out a background, go to Adjustments > Levels, and hold down option while selecting and sliding either the white or the black slider. This will give you a hard graphic showing which pixels will be 100% black or white.
+* If you're knocking out a background, go to **Adjustments > Levels**, and hold down option while selecting and sliding either the white or the black slider. This will give you a hard graphic showing which pixels will be 100% black or white.
 
 ### On Illustrator:
 
@@ -26,19 +26,19 @@
 
 * One of the things Illustrator does well is allowing you very fine control over strokes. You can pretty much control everything about a stroke, not just its color and thickness.
 
-* You can also turn strokes into shapes by going to Object > Expand. This is useful when knocking stuff out using Pathfinder.
+* You can also turn strokes into shapes by going to **Object > Expand**. This is useful when knocking stuff out using **Window > Pathfinder**.
 
-* Like InDesign, option-click-drag will duplicate an object. Unlike InDesign, Command-D will replicate an action.
+* Like InDesign, **option-click-drag** will duplicate an object. Unlike InDesign, **Command-D** will replicate an action.
 
-* Double-clicking on the Rotate or Scale tools will open up a dialog box. In these boxes, you can numerically set the rotation or scale, and you can select Copy instead of just OK.
+* Double-clicking on the **Rotate** or **Scale** tools will open up a dialog box. In these boxes, you can numerically set the rotation or scale, and you can select Copy instead of just OK.
 
 * Doing this once and then using Command-D will allow you to algorithmically copy something around a point or scale up from a point. 
 
-* If you have a collection of objects, you can change each of them to a specific end (50% of the size, say, or 30 degrees rotation) or you can even do it randomly using Object > Transform > Transform Each.
+* If you have a collection of objects, you can change each of them to a specific end (50% of the size, say, or 30 degrees rotation) or you can even do it randomly using **Object > Transform > Transform Each...**.
 
-* If you've made an object, you can turn it into a brush. Open up Window > Brushes panel, select your object, and in the submenu of the Brushes panel, select New Brush > Scatter Brush. Set the scale and spacing in the dialog box.
+* If you've made an object, you can turn it into a brush. Open up **Window > Brushes** panel, select your object, and in the submenu of the Brushes panel, select **New Brush > Scatter Brush**. Set the scale and spacing in the dialog box.
 
-* We didn't cover it in class, but you can also create patterns in Illustrator in a very similar way. here's the 7-minute tutorial on it: https://www.linkedin.com/learning/illustrator-cc-2015-one-on-one-mastery/introducing-the-automated-pattern-editor?u=75880858.
+* We didn't cover it in class, but you can also create patterns in Illustrator in a very similar way. [Here's the 7-minute tutorial on it](https://www.linkedin.com/learning/illustrator-cc-2015-one-on-one-mastery/introducing-the-automated-pattern-editor?u=75880858).
 
 ### In General:
 
