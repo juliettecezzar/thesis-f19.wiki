@@ -1,7 +1,10 @@
-9-9:20 
+9-9:40 
 * Please fill out evaluations.
 
-9:20–12:00
+9:40–9:50
+* Overview
+
+9:50–12:00
 * Presentations
 
 12:00—12:30
