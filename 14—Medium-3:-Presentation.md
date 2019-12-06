@@ -7,10 +7,10 @@
 9:50–12:00
 * Presentations
 
-12:00—12:30
+12:30—1:00
 * Break
 
-12:30–2:40
+1:00–2:40
 * Presentations
 
 ## IN CLASS
