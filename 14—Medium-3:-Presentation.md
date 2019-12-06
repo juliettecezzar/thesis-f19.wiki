@@ -5,7 +5,7 @@
 * Presentations
 
 12:00—12:30
-*Break
+* Break
 
 12:30–2:40
-*Presentations
+* Presentations
