@@ -12,3 +12,8 @@
 
 12:30–2:40
 * Presentations
+
+## IN CLASS
+Presentations: Manuel Miranda and Anastasia Kharchenko.
+I'm exploring _____ through the lens of ____ for ______ using ______.
+[subject][question][audience][medium}.
