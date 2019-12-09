@@ -1,19 +1,11 @@
-9-9:40 
-* Please fill out evaluations.
+## FOR NEXT FRIDAY (FINAL CRITIQUE) 
+We will have final presentations with visiting critics [Manuel Miranda](http://www.manuelmiranda.info/) and [Anastasia Kharchenko](https://anastasiakharchenko.com/). Please come at 9AM prepared with your materials and a digital presentation. Your presentation should take no longer than five minutes, to allow time for discussion.
 
-9:40–9:50
-* Overview
+[Here is a template to determine the order of what you will present](https://www.dropbox.com/s/y3upkrgcg9q98oy/thesis-1-presentation-template.idml?dl=0). Please add pages as needed. [Please post PDFs to the folder here](https://drive.google.com/drive/u/1/folders/1G4UG-kxZz07yYEiexuCyzsNDYqtOSZ-2). You can use any other presentation software: just use the same order: name, question, statement, precedents/references, iterations/projects, next steps.
 
-9:50–12:00
-* Presentations
-
-12:30—1:00
-* Break
-
-1:00–2:40
-* Presentations
+After you put it together, translate your presentation into a 150-250-word summary on your blog for a design audience. Explain what you have made, what it is responding to/asking, and the larger questions that it suggests.
 
 ## IN CLASS
-Presentations: Manuel Miranda and Anastasia Kharchenko.
-I'm exploring _____ through the lens of ____ for ______ using ______.
-[subject][question][audience][medium}.
+
+Evaluations and presentations of Medium #3.
+
