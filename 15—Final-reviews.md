@@ -1,0 +1,6 @@
+Thank you for a wonderful semester! Some parting thoughts and requests:
+
+* Please make sure you have your statement and a link to your presentation PDF up on your blog.
+* Print out your statement and carry it around with you for the next few weeks. When you have thoughts, write them down on that sheet. Think about how you extend and show your curiosity.
+* Be prepared for the repetition of "what are you going to do after you graduate?" during the break. The people asking aren't really looking for an answer. You can just say "I'm going to work with people I like on something I care about." 
+* Now is as good a time as any to ask who you want to work with and what you think matters. As promised, here are some chapters from my book. I would start with [these interviews](https://www.dropbox.com/s/k6h2i5zo6v313ts/interviews-edited.pdf?dl=0), this chapter on [where designers work](https://www.dropbox.com/s/0stdvgm9ovfhobt/aiga-ch3-where-designers-work-spreads.pdf?dl=0), and this chapter on [first steps](https://www.dropbox.com/s/n0p0plgu8l8mdlo/aiga-ch4-first-steps.pdf?dl=0). You can download [all of the chapters here](https://www.dropbox.com/s/k1pycntarqowpv9/chapters_smaller_files.zip?dl=0).
